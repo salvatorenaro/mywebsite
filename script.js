@@ -72,10 +72,12 @@ gsap.from('.citta', {
 
 
 
-const sr = ScrollReveal({
-  distance: "65px",
-  delay: 450,
-});
+if (typeof ScrollReveal !== "undefined") {
+  const sr = ScrollReveal({
+    distance: "65px",
+    delay: 450,
+  });
 
-sr.reveal(".menu", { delay: 450, origin: "top" });
-sr.reveal("i", { delay: 500, origin: "right" });
+  sr.reveal(".menu", { delay: 450, origin: "top" });
+  sr.reveal("i", { delay: 500, origin: "right" });
+}
