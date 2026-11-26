@@ -892,3 +892,10 @@ section:first-of-type .wrap2-text button {
         font-weight: 500;
     }
 }
+
+html.is-mobile,
+html.is-mobile body {
+    height: auto;
+    overflow-x: clip;
+    overflow-y: visible;
+}
