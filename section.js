@@ -5,6 +5,8 @@ const isMobile =
   window.innerWidth < 768;
 const SCROLLER = isMobile ? window : "#main";
 
+if (isMobile) document.documentElement.classList.add("is-mobile");
+
 ScrollTrigger.config({ ignoreMobileResize: true });
 
 function loco() {
